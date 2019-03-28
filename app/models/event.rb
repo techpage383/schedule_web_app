@@ -1,4 +1,4 @@
 class Event < ApplicationRecord
-  belongs_to :group
+  belongs_to :project
   belongs_to :user
 end
